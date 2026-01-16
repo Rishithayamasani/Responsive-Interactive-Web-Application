@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 – Responsive Interactive Website</title>
+
+  <!-- Link CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Responsive & Interactive Website</h1>
+  <p>CSS Media Queries | JavaScript | API</p>
+</header>
+
+<div class="container">
+
+  <!-- Quiz Section -->
+  <div class="card">
+    <h2>📝 Quiz</h2>
+    <p id="question">What does JavaScript do?</p>
+
+    <div class="options">
+      <button onclick="checkAnswer('A')">A. Adds interactivity</button>
+      <button onclick="checkAnswer('B')">B. Styles the page</button>
+      <button onclick="checkAnswer('C')">C. Creates database</button>
+    </div>
+
+    <p id="result"></p>
+  </div>
+
+  <!-- API Section -->
+  <div class="card">
+    <h2>😂 Random Joke</h2>
+    <p id="joke">Click the button to load a joke</p>
+    <button onclick="getJoke()">Get Joke</button>
+  </div>
+
+</div>
+
+<!-- Link JavaScript -->
+<script src="script.js"></script>
+</body>
+</html>
